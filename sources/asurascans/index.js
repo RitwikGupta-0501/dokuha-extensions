@@ -10,11 +10,11 @@
 const manifest = {
   "id": "asurascans",
   "name": "Asura Scans",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "lang": "en",
   "baseUrl": "https://asurascans.com",
   "type": "COMIC",
-  "iconUrl": "https://raw.githubusercontent.com/m2k3a/mangayomi-extensions/main/javascript/icon/en.asurascans.png",
+  "iconUrl": "https://asurascans.com/images/logo.webp",
   "isNsfw": false
 };
 
